@@ -1,2 +1,1 @@
-# expense-tracker-javascript
-Rastreador de despesas desenvolvido com JavaScript, HTML e CSS.
+# TripleTen web_project_expenses
